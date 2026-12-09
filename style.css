@@ -1,0 +1,712 @@
+/* =========================
+   PENGATURAN DASAR
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #23412d;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #edf4ee;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #23412d;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: #344b3b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu .aktif {
+    color: #4caf63;
+}
+
+.menu-kanan {
+    display: flex;
+    gap: 18px;
+}
+
+.menu-kanan a {
+    color: #23412d;
+    font-size: 22px;
+}
+
+
+/* =========================
+   BAGIAN UTAMA
+========================= */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 50px;
+    min-height: 570px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.label {
+    display: inline-block;
+    color: #4caf63;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #758278;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.hero-button {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.btn-utama {
+    display: inline-block;
+    background: #4caf63;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn-utama:hover {
+    background: #358b4b;
+}
+
+.btn-kedua {
+    color: #23412d;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero-gambar {
+    width: 50%;
+}
+
+.hero-gambar img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 45% 45% 10px 10px;
+}
+
+.statistik {
+    display: flex;
+    gap: 45px;
+    margin-top: 50px;
+}
+
+.statistik h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.statistik p {
+    font-size: 12px;
+}
+
+
+/* =========================
+   JUDUL BAGIAN
+========================= */
+
+.judul-bagian {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.judul-bagian span,
+.judul-produk span {
+    color: #4caf63;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.judul-bagian h2,
+.judul-produk h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.judul-bagian p {
+    color: #758278;
+    font-size: 14px;
+}
+
+
+/* =========================
+   KATEGORI
+========================= */
+
+.kategori {
+    padding: 75px 10%;
+    background: #f7faf7;
+}
+
+.kategori-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.kategori-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.kategori-card:hover {
+    transform: translateY(-6px);
+}
+
+.kategori-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.kategori-card h3 {
+    font-size: 16px;
+    margin: 15px 0 8px;
+}
+
+.kategori-card p {
+    color: #758278;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   PRODUK UNGGULAN
+========================= */
+
+.produk {
+    padding: 80px 10%;
+}
+
+.judul-produk {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.judul-produk p {
+    color: #758278;
+    font-size: 13px;
+}
+
+.lihat-semua {
+    color: #4caf63;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.produk-card {
+    background: #edf4ee;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #00000012;
+}
+
+.produk-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produk-info {
+    padding: 10px 3px;
+}
+
+.produk-info span {
+    color: #839087;
+    font-size: 11px;
+}
+
+.produk-info h3 {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.produk-info .harga {
+    color: #4caf63;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.produk-info a {
+    display: inline-block;
+    color: #23412d;
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom: 1px solid #4caf63;
+    padding-bottom: 4px;
+}
+
+
+/* =========================
+   TENTANG KAMI
+========================= */
+
+.tentang {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    padding: 80px 10%;
+    background: #f7faf7;
+}
+
+.tentang-gambar {
+    width: 50%;
+}
+
+.tentang-gambar img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.tentang-text {
+    width: 50%;
+}
+
+.tentang-text span {
+    color: #4caf63;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.tentang-text h2 {
+    font-size: 32px;
+    line-height: 1.4;
+    margin: 18px 0;
+}
+
+.tentang-text p {
+    color: #758278;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.tentang-text .btn-utama {
+    margin-top: 10px;
+}
+
+
+/* =========================
+   KEUNGGULAN
+========================= */
+
+.keunggulan {
+    padding: 80px 10%;
+}
+
+.keunggulan-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.keunggulan-card {
+    text-align: center;
+    padding: 30px 18px;
+    background: #f0f6f0;
+    border-radius: 10px;
+}
+
+.ikon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.keunggulan-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.keunggulan-card p {
+    color: #758278;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   PRODUK TERBARU
+========================= */
+
+.produk-terbaru {
+    padding: 80px 10%;
+    background: #f7faf7;
+}
+
+
+/* =========================
+   TESTIMONI
+========================= */
+
+.testimoni {
+    padding: 80px 10%;
+}
+
+.testimoni-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.testimoni-card {
+    padding: 30px;
+    background: #f0f6f0;
+    border-radius: 10px;
+}
+
+.bintang {
+    color: #e5aa38;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.testimoni-card p {
+    color: #526257;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.testimoni-card h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.testimoni-card span {
+    color: #879188;
+    font-size: 12px;
+}
+
+
+/* =========================
+   NEWSLETTER
+========================= */
+
+.newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 55px 8%;
+    margin: 20px 10% 70px;
+    background: #234b32;
+    color: white;
+    border-radius: 12px;
+}
+
+.newsletter span {
+    color: #a9d9af;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.newsletter h2 {
+    font-size: 26px;
+    margin: 12px 0;
+}
+
+.newsletter p {
+    color: #d0ded2;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.btn-newsletter {
+    background: white;
+    color: #23412d;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #edf4ee;
+    padding: 55px 10% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-container h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer-container h3 {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.footer-container p {
+    color: #758278;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.footer-container a {
+    display: block;
+    color: #758278;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-container a:hover {
+    color: #4caf63;
+}
+
+.footer-info p {
+    max-width: 260px;
+}
+
+.copyright {
+    border-top: 1px solid #dce6dc;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.copyright p {
+    color: #758278;
+    font-size: 12px;
+}
+
+
+/* =========================
+   TAMPILAN HP / RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .kategori-container,
+    .keunggulan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 7%;
+    }
+
+    .hero-text,
+    .hero-gambar {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-gambar img {
+        height: 300px;
+    }
+
+    .statistik {
+        gap: 20px;
+    }
+
+    .statistik h2 {
+        font-size: 19px;
+    }
+
+    .kategori,
+    .produk,
+    .tentang,
+    .keunggulan,
+    .testimoni,
+    .produk-terbaru {
+        padding: 55px 7%;
+    }
+
+    .kategori-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .produk-card img {
+        height: 140px;
+    }
+
+    .tentang {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .tentang-gambar,
+    .tentang-text {
+        width: 100%;
+    }
+
+    .tentang-gambar img {
+        height: 280px;
+    }
+
+    .keunggulan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimoni-container {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter {
+        margin: 20px 5% 50px;
+        padding: 30px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .newsletter h2 {
+        font-size: 22px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+}
